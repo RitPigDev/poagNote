@@ -5,5 +5,7 @@ The fourth app under RitPigDev's .poagit software project.
 <img width="1366" height="648" alt="Capture" src="https://github.com/user-attachments/assets/2930b0d3-7d14-4a7f-88a0-f747827b407d" />
 <b>A capture of the "Metro" theme in poagNote (Nov 2026).</b>  
   
-Disclaimer: poagNote is a experimental reimplementation of importing .onenotepkg file formats, and is in no way affiliated with Microsoft.  
-Please email any concerns to ritpigdev@gmail.com
+Disclaimer: poagNote is an independently developed, experimental notebook editor and reimplementation of OneNote notebook import functionality, including support for .one and .onepkg files.
+  
+poagNote is not affiliated with, endorsed by, or sponsored by Microsoft Corporation. No proprietary Microsoft OneNote source code has knowingly been incorporated.
+Please direct any concerns to ritpigdev@gmail.com.
